@@ -8,7 +8,7 @@ def create_app():
 
     app.config["SECRET_KEY"] = os.getenv(
         "SECRET_KEY",
-        "development-only-change-this"
+        os.urandom(32)
     )
 
     app.config["MAX_CONTENT_LENGTH"] = 15 * 1024 * 1024
@@ -23,3 +23,4 @@ def create_app():
     app.register_blueprint(main)
 
     return app
+
