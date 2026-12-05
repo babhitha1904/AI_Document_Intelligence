@@ -1,0 +1,36 @@
+
+{% extends "base.html" %}
+
+{% block title %}Upload Document | DocuMind AI{% endblock %}
+
+{% block content %}
+
+<section class="page-heading">
+    <span class="eyebrow">DOCUMENT MANAGEMENT</span>
+    <h1>Upload Your Document</h1>
+    <p>Upload a PDF file for AI-powered analysis.</p>
+</section>
+
+<section class="workspace-card">
+    <div class="feature-icon">↑</div>
+
+    <h2>Choose Your PDF</h2>
+    <p>Select a text-based PDF document (maximum 15 MB).</p>
+
+    <form id="uploadForm">
+        <input
+            type="file"
+            id="pdfFile"
+            accept=".pdf,application/pdf"
+            required
+        >
+
+        <button class="primary-btn" type="submit">
+            Upload & Process PDF
+        </button>
+    </form>
+
+    <p id="uploadStatus" class="status-message"></p>
+</section>
+
+{% endblock %}

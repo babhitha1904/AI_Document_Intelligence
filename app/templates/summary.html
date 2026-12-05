@@ -1,0 +1,29 @@
+
+{% extends "base.html" %}
+
+{% block title %}Summary | DocuMind AI{% endblock %}
+
+{% block content %}
+
+<section class="page-heading">
+    <span class="eyebrow">AI-POWERED CONTENT EXTRACTION</span>
+    <h1>Document Summary</h1>
+    <p>Get important points from your uploaded document.</p>
+</section>
+
+<section class="workspace-card">
+    <div class="feature-icon">▤</div>
+
+    <h2>Generate Your Summary</h2>
+    <p>Our system identifies important sentences from your PDF.</p>
+
+    <button class="primary-btn" id="summaryButton">
+        Generate Summary →
+    </button>
+
+    <div id="result" class="summary-result">
+        Your document summary will appear here.
+    </div>
+</section>
+
+{% endblock %}

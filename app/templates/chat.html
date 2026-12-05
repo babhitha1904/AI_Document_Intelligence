@@ -1,0 +1,40 @@
+
+{% extends "base.html" %}
+
+{% block title %}AI Chat | DocuMind AI{% endblock %}
+
+{% block content %}
+
+<section class="page-heading">
+    <span class="eyebrow">INTELLIGENT QUESTION ANSWERING</span>
+    <h1>Chat With Your Document</h1>
+    <p>Ask questions and retrieve relevant information from your PDF.</p>
+</section>
+
+<section class="workspace-card">
+    <div class="chat-header">
+        <div>
+            <h2>✧ Document Assistant</h2>
+            <p>Ask anything about your uploaded PDF.</p>
+        </div>
+        <span class="online-label">● Ready</span>
+    </div>
+
+    <div id="result" class="chat-result">
+        Hello! Upload a PDF first, then ask a question about its content.
+    </div>
+
+    <div class="chat-input-area">
+        <input
+            type="text"
+            id="question"
+            placeholder="Ask something about your PDF..."
+        >
+
+        <button class="primary-btn" id="askButton">
+            Ask AI →
+        </button>
+    </div>
+</section>
+
+{% endblock %}

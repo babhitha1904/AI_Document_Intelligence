@@ -1,0 +1,39 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{% block title %}DocuMind AI{% endblock %}</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+<div class="app-layout">
+    <aside class="sidebar">
+        <div class="brand">✦ DocuMind AI</div>
+        <p class="menu-label">WORKSPACE</p>
+
+        <a href="{{ url_for('main.home') }}">⌂ Dashboard</a>
+        <a href="{{ url_for('main.upload_page') }}">↑ Upload Document</a>
+        <a href="{{ url_for('main.chat_page') }}">✧ AI Chat</a>
+        <a href="{{ url_for('main.summary_page') }}">▤ Summary</a>
+
+        <div class="sidebar-bottom">
+            <span>AI Document Intelligence</span>
+            <small>Smart PDF Assistant</small>
+        </div>
+    </aside>
+
+    <main class="main-content">
+        <div class="topbar">
+            <span>AI WORKSPACE</span>
+            <span class="status-dot">● System Online</span>
+        </div>
+
+        {% block content %}{% endblock %}
+    </main>
+</div>
+
+<script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>

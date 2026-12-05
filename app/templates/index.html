@@ -1,0 +1,59 @@
+
+{% extends "base.html" %}
+{% block title %}Dashboard | DocuMind AI{% endblock %}
+
+{% block content %}
+<section class="welcome">
+    <span class="eyebrow">YOUR INTELLIGENT DOCUMENT WORKSPACE</span>
+    <h1>Understand documents.<br><span>Work smarter with AI.</span></h1>
+    <p>Upload your PDF, ask questions and generate meaningful summaries in one place.</p>
+    <a class="primary-btn" href="{{ url_for('main.upload_page') }}">Get Started →</a>
+</section>
+
+<section class="stats-grid">
+    <div class="stat-card">
+        <span>◫</span>
+        <h2>PDF</h2>
+        <p>Document Input</p>
+    </div>
+    <div class="stat-card">
+        <span>✧</span>
+        <h2>AI</h2>
+        <p>Smart Retrieval</p>
+    </div>
+    <div class="stat-card">
+        <span>▤</span>
+        <h2>Text</h2>
+        <p>Quick Summaries</p>
+    </div>
+</section>
+
+<section class="section-heading">
+    <h2>Explore Features</h2>
+    <p>Everything you need to understand your documents.</p>
+</section>
+
+<section class="feature-grid">
+    <a class="feature-card" href="{{ url_for('main.upload_page') }}">
+        <div class="feature-icon">↑</div>
+        <h3>Upload Document</h3>
+        <p>Upload PDF files and extract readable document content.</p>
+        <span>Explore feature →</span>
+    </a>
+
+    <a class="feature-card" href="{{ url_for('main.chat_page') }}">
+        <div class="feature-icon">✧</div>
+        <h3>Ask AI</h3>
+        <p>Ask questions and find relevant information from your PDF.</p>
+        <span>Explore feature →</span>
+    </a>
+
+    <a class="feature-card" href="{{ url_for('main.summary_page') }}">
+        <div class="feature-icon">▤</div>
+        <h3>Document Summary</h3>
+        <p>Generate a short summary of your uploaded document.</p>
+        <span>Explore feature →</span>
+    </a>
+</section>
+{% endblock %}
+
